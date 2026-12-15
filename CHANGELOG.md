@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`9f0cc48`](https://github.com/stdlib-js/stdlib/commit/9f0cc481a9593402f725b341890435566eb0d98d) - **docs:** improve doctests for complex number instances in `complex/float32/base/add` [(#17515)](https://github.com/stdlib-js/stdlib/pull/17515) _(by Deepak Meena)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`f4bc442`](https://github.com/stdlib-js/stdlib/commit/f4bc442f019061ce55cc1a654722a325e35fd5f0) - **test:** remove redundant filename output in test blocks [(#12951)](https://github.com/stdlib-js/stdlib/pull/12951) _(by Abdul Kaium)_
 -   [`1a74bc4`](https://github.com/stdlib-js/stdlib/commit/1a74bc4653caacbd0f3f3a8cfbc1d205e3884d4b) - **test:** fix `real`/`imag` import in `complex/float32/base/add` [(#12065)](https://github.com/stdlib-js/stdlib/pull/12065) _(by Karan Anand)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
+-   Deepak Meena
 -   Karan Anand
 -   Philipp Burckhardt
 
